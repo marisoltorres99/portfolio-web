@@ -67,7 +67,7 @@ function App() {
               </li>
 
               <li className="hito hito-actual">
-                <span className="hito-etiqueta">Hoy</span>
+                <span className="hito-etiqueta">Actualidad</span>
                 <p className="about-destacado">
                   Hoy me dedico a crear soluciones digitales que ayudan a personas y negocios a
                   organizar su trabajo, simplificar tareas y aprovechar mejor su tiempo.
