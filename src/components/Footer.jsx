@@ -12,7 +12,9 @@ function Footer() {
       </h2>
 
       <p>
-        marisooltorrees@gmail.com
+        <a href="mailto:marisooltorrees@gmail.com" className="footer-email">
+          marisooltorrees@gmail.com
+        </a>
       </p>
 
       <p>

@@ -17,3 +17,16 @@
 .footer p {
   color: #cfcfcf;
 }
+.footer-email {
+  color: #8b5cf6;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.footer-email:hover {
+  color: #7c3aed;
+
+  text-decoration: underline;
+}
