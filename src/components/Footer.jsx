@@ -18,6 +18,10 @@ function Footer() {
       </p>
 
       <p>
+        WhatsApp: @marisoltorres99
+      </p>
+
+      <p>
         Rosario, Argentina
       </p>
 
