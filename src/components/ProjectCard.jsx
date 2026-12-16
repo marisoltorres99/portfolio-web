@@ -23,9 +23,9 @@ function ProjectCard({ titulo, descripcion, tecnologias, imagen, github, demo })
 
       <div className="project-buttons">
 
-        <a href={github}target="_blank">GitHub</a>
+        <a href={demo} target="_blank">Ver demo</a>
 
-        <a href={demo} target="_blank">Demo</a>
+        {github && <a href={github} target="_blank">GitHub</a>}
       </div>
     </div>
   )

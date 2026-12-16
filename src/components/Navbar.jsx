@@ -11,6 +11,10 @@ function Navbar() {
       <ul className="navbar-links">
 
         <li>
+          <a href="#servicios">Servicios</a>
+        </li>
+
+        <li>
           <a href="#proyectos">Proyectos</a>
         </li>
 

@@ -191,3 +191,170 @@ body {
 
   font-size: 20px;
 }
+
+.services-section {
+  padding: 40px;
+
+  color: white;
+}
+
+.services-section h2 {
+  font-size: 40px;
+
+  margin-bottom: 16px;
+}
+
+.services-intro,
+.services-cierre {
+  color: #cfcfcf;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  max-width: 700px;
+}
+
+.services-intro {
+  margin: 0 0 32px;
+}
+
+.services-container {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+}
+
+.service-card {
+  background-color: #1e1e1e;
+
+  border: 1px solid #2c2c2c;
+
+  border-radius: 16px;
+
+  padding: 24px;
+
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  border-color: #8b5cf6;
+
+  transform: translateY(-3px);
+}
+
+.service-icon {
+  color: #8b5cf6;
+}
+
+.service-card h3 {
+  font-size: 20px;
+
+  margin: 16px 0 8px;
+}
+
+.service-card p {
+  color: #cfcfcf;
+
+  line-height: 1.6;
+
+  margin: 0;
+}
+
+.services-cierre {
+  color: white;
+
+  font-size: 20px;
+
+  margin: 40px 0 24px;
+}
+
+.services-boton {
+  display: inline-block;
+
+  background-color: #8b5cf6;
+
+  color: white;
+
+  padding: 12px 24px;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.services-boton:hover {
+  background-color: #7c3aed;
+
+  transform: translateY(-2px);
+}
+
+.service-demo {
+  display: inline-block;
+
+  margin-top: 16px;
+
+  font-size: 14px;
+
+  color: #8b5cf6;
+
+  text-decoration: none;
+}
+
+.service-demo:hover {
+  color: #7c3aed;
+}
+
+.service-demo-pendiente {
+  color: #8a8a8a;
+}
+
+.projects-intro {
+  color: #cfcfcf;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  max-width: 700px;
+
+  margin: 0 0 32px;
+}
+
+.projects-grupo {
+  margin-bottom: 32px;
+}
+
+.projects-grupo-titulo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: white;
+
+  font-size: 22px;
+
+  margin: 0 0 16px;
+}
+
+.projects-pendiente {
+  color: #8a8a8a;
+
+  border: 1px dashed #2c2c2c;
+
+  border-radius: 16px;
+
+  padding: 20px 24px;
+
+  margin: 0;
+
+  width: 320px;
+
+  max-width: 100%;
+}
