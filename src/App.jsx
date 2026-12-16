@@ -3,6 +3,7 @@ import ProjectCard from "./components/ProjectCard"
 import "./App.css"
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
+import gestionStockImg from "./assets/gestion-stock.png"
 import { CalendarClock, Package, ClipboardList, Wallet, Lightbulb } from "lucide-react"
 
 function App() {
@@ -19,7 +20,17 @@ function App() {
   //   demo: "https://...",
   //   github: "https://..."     // opcional
   // }
-  const proyectos = []
+  const proyectos = [
+    {
+      id: 1,
+      servicio: 2,
+      titulo: "Gestión de Stock",
+      descripcion: "Sistema web para administrar productos, clientes, ventas y pagos, con informes de ventas diarias, productos más vendidos y clientes con deudas.",
+      tecnologias: ["Python", "Flask", "SQL", "Bootstrap"],
+      imagen: gestionStockImg,
+      demo: "https://gestionstock-l3qd.onrender.com/"
+    }
+  ]
 
   const servicios = [
     {
