@@ -47,14 +47,17 @@ function App() {
             </h2>
 
             <p>
-              Soy Analista Universitaria de Sistemas.
-              Me especializo en desarrollo Full Stack y disfruto crear aplicaciones web funcionales,
-              modernas y enfocadas en resolver problemas reales.
+              Mi interés por la tecnología comenzó desde pequeña. Siempre disfruté pasar tiempo
+              en la computadora, ya fuera jugando o buscando información. Con el tiempo, esa
+              curiosidad se transformó en el interés por descubrir cómo la tecnología podía
+              utilizarse para simplificar tareas, resolver problemas y hacer más fácil el día a
+              día de las personas. Esto me llevó a comenzar mi formación profesional en la
+              universidad.
             </p>
 
-            <p>
-              He trabajado en proyectos utilizando tecnologías como Python, Flask, React, .NET,
-              JavaScript y bases de datos SQL.
+            <p className="about-destacado">
+              Hoy me dedico a crear soluciones digitales que ayudan a personas y negocios a
+              organizar su trabajo, simplificar tareas y aprovechar mejor su tiempo.
             </p>
 
           </section>

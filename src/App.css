@@ -103,13 +103,23 @@ body {
 
   line-height: 1.8;
 
-  max-width: 900px;
-
-  margin-bottom: 20px;
+  max-width: 700px;
 
   font-size: 18px;
 
-  margin: 0 auto 20px;
+  margin: 0 0 20px;
+}
+
+.about-section .about-destacado {
+  color: white;
+
+  font-size: 20px;
+
+  border-left: 3px solid #8b5cf6;
+
+  padding-left: 20px;
+
+  margin-top: 32px;
 }
 
 .education-section {
