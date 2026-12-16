@@ -358,3 +358,41 @@ body {
 
   max-width: 100%;
 }
+
+.idea-section {
+  padding: 40px;
+}
+
+.idea-card {
+  background-color: #1e1e1e;
+
+  border: 1px solid #8b5cf6;
+
+  border-radius: 16px;
+
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+
+  padding: 48px 32px;
+
+  text-align: center;
+
+  color: white;
+}
+
+.idea-card h2 {
+  font-size: 32px;
+
+  margin: 16px 0;
+}
+
+.idea-card p {
+  color: #cfcfcf;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  max-width: 600px;
+
+  margin: 0 auto 28px;
+}

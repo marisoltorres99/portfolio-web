@@ -3,7 +3,7 @@ import ProjectCard from "./components/ProjectCard"
 import "./App.css"
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
-import { CalendarClock, Package, ClipboardList, Wallet } from "lucide-react"
+import { CalendarClock, Package, ClipboardList, Wallet, Lightbulb } from "lucide-react"
 
 function App() {
 
@@ -193,6 +193,28 @@ function App() {
               <span>JavaScript</span>
               <span>SQL</span>
               <span>.NET</span>
+
+            </div>
+
+          </section>
+
+          <section className="idea-section">
+
+            <div className="idea-card">
+
+              <Lightbulb size={40} className="service-icon" />
+
+              <h2>¿Tenés otra idea en mente?</h2>
+
+              <p>
+                Los servicios de arriba son solo algunos ejemplos. Si tu negocio necesita un
+                sistema distinto, pensado a medida, contame tu idea y vemos juntos cómo hacerla
+                realidad.
+              </p>
+
+              <a href="#contacto" className="services-boton">
+                Hablemos de tu idea
+              </a>
 
             </div>
 
