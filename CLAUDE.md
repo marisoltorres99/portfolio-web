@@ -25,5 +25,7 @@ There is no test suite.
 - Projects are defined as a hardcoded `proyectos` array in `App.jsx` (`id`, `titulo`, `descripcion`, `tecnologias`, `imagen`, `github`, `demo`) and rendered through `ProjectCard`. To add a project, add an entry there and import its screenshot from `src/assets/`.
 - `src/components/` contains `Navbar`, `Hero`, `ProjectCard`, `Footer`; each has a co-located `.css` file it imports itself. Page-level section styles live in `src/App.css`.
 - Navigation is anchor-based: Navbar links point to `#proyectos`, `#tecnologias` and `#contacto` (the `id` on the `Footer`). Renaming those section ids breaks the nav.
-- `src/index.css` defines the global CSS custom properties (`--text`, `--accent`, `--bg`, etc.) with a `prefers-color-scheme: dark` override; reuse these variables instead of hardcoding colors.
-- Icons come from `lucide-react`.
+- The "Tecnologías" section is a hardcoded list of `<span>` tags in `App.jsx`, independent of each project's `tecnologias`; update it separately.
+- Styling: `src/index.css` still holds the Vite template's CSS custom properties (`--text`, `--accent`, `--bg`, …, with a `prefers-color-scheme: dark` override), but `App.css` and the component stylesheets don't use them — they hardcode a fixed dark theme (backgrounds `#121212`/`#1e1e1e`, borders `#2c2c2c`, text `#cfcfcf`, accent `#8b5cf6` with hover `#7c3aed`). Match that palette when adding styles.
+- Icons come from `lucide-react`. Social links (GitHub, LinkedIn) are hardcoded in `Hero.jsx`; contact info (email, city) in `Footer.jsx`.
+- `src/assets/` also contains unused images (extra screenshots `*-2..4.png`, `hero.png`, `react.svg`, `vite.svg`); only `telegram-bot-1.png` and `stock-1.png` are imported.
