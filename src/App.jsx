@@ -46,39 +46,35 @@ function App() {
               Sobre mí
             </h2>
 
-            <p>
-              Mi interés por la tecnología comenzó desde pequeña. Siempre disfruté pasar tiempo
-              en la computadora, ya fuera jugando o buscando información. Con el tiempo, esa
-              curiosidad se transformó en el interés por descubrir cómo la tecnología podía
-              utilizarse para simplificar tareas, resolver problemas y hacer más fácil el día a
-              día de las personas. Esto me llevó a comenzar mi formación profesional en la
-              universidad.
-            </p>
+            <ol className="linea-tiempo">
 
-            <p className="about-destacado">
-              Hoy me dedico a crear soluciones digitales que ayudan a personas y negocios a
-              organizar su trabajo, simplificar tareas y aprovechar mejor su tiempo.
-            </p>
+              <li className="hito">
+                <span className="hito-etiqueta">Los comienzos</span>
+                <p>
+                  Mi interés por la tecnología comenzó desde pequeña. Siempre disfruté pasar tiempo
+                  en la computadora, ya fuera jugando o buscando información. Con el tiempo, esa
+                  curiosidad se transformó en el interés por descubrir cómo la tecnología podía
+                  utilizarse para simplificar tareas, resolver problemas y hacer más fácil el día a
+                  día de las personas. Esto me llevó a comenzar mi formación profesional en la
+                  universidad.
+                </p>
+              </li>
 
-          </section>
+              <li className="hito">
+                <span className="hito-etiqueta">Formación</span>
+                <h3>Analista Universitaria de Sistemas</h3>
+                <p>Universidad Tecnológica Nacional</p>
+              </li>
 
-          <section className="education-section">
+              <li className="hito hito-actual">
+                <span className="hito-etiqueta">Hoy</span>
+                <p className="about-destacado">
+                  Hoy me dedico a crear soluciones digitales que ayudan a personas y negocios a
+                  organizar su trabajo, simplificar tareas y aprovechar mejor su tiempo.
+                </p>
+              </li>
 
-            <h2>
-              Educación
-            </h2>
-
-            <div className="education-card">
-
-              <h3>
-                Analista Universitaria de Sistemas
-              </h3>
-
-              <p>
-                Universidad Tecnológica Nacional
-              </p>
-
-            </div>
+            </ol>
 
           </section>
 

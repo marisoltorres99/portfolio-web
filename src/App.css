@@ -110,48 +110,84 @@ body {
   margin: 0 0 20px;
 }
 
+.linea-tiempo {
+  list-style: none;
+
+  margin: 0;
+
+  padding: 0 0 0 32px;
+
+  border-left: 2px solid #8b5cf6;
+
+  max-width: 700px;
+}
+
+.hito {
+  position: relative;
+
+  padding-bottom: 40px;
+}
+
+.hito:last-child {
+  padding-bottom: 0;
+}
+
+.hito::before {
+  content: "";
+
+  position: absolute;
+
+  left: -41px;
+
+  top: 4px;
+
+  width: 16px;
+
+  height: 16px;
+
+  box-sizing: border-box;
+
+  border-radius: 50%;
+
+  border: 3px solid #8b5cf6;
+
+  background-color: #121212;
+}
+
+.hito-actual::before {
+  background-color: #8b5cf6;
+}
+
+.hito-etiqueta {
+  display: block;
+
+  color: #8b5cf6;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 8px;
+}
+
+.hito h3 {
+  color: white;
+
+  font-size: 22px;
+
+  margin: 0 0 4px;
+}
+
+.about-section .hito p {
+  margin: 0;
+}
+
 .about-section .about-destacado {
   color: white;
 
   font-size: 20px;
-
-  border-left: 3px solid #8b5cf6;
-
-  padding-left: 20px;
-
-  margin-top: 32px;
-}
-
-.education-section {
-  padding: 40px;
-
-  color: white;
-}
-
-.education-card {
-  background-color: #1e1e1e;
-
-  padding: 24px;
-
-  border-radius: 16px;
-
-  margin-bottom: 20px;
-
-  border: 1px solid #2c2c2c;
-
-  transition: 0.3s;
-}
-
-.education-card:hover {
-  border-color: #8b5cf6;
-
-  transform: translateY(-3px);
-}
-
-.education-card h3 {
-  margin-top: 0;
-}
-
-.education-card p {
-  color: #cfcfcf;
 }
