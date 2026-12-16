@@ -99,6 +99,8 @@ function App() {
 
           <section id="servicios" className="services-section">
 
+            <span className="seccion-etiqueta">Servicios</span>
+
             <h2>¿Tu negocio todavía depende de tareas manuales?</h2>
 
             <p className="services-intro">

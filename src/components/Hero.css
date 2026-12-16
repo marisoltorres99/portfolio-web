@@ -27,8 +27,9 @@
 }
 
 .hero-title {
-  font-size: 72px;
-  margin-bottom: 12px;
+  font-size: 56px;
+  letter-spacing: -1px;
+  margin: 0 0 12px;
 }
 
 .hero-description {

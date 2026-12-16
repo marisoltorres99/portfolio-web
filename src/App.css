@@ -9,7 +9,6 @@ html {
 body {
   margin: 0;
   background-color: #121212;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 .main-container {
@@ -17,56 +16,47 @@ body {
   margin: 0 auto;
 }
 
-@media (max-width: 768px) {
+/* Estructura común de las secciones */
 
-  .navbar {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .hero-title {
-    font-size: 48px;
-  }
-
-  .hero-description {
-    font-size: 18px;
-  }
-
-  .projects-container {
-    justify-content: center;
-  }
-
+.about-section,
+.services-section,
+.projects-section,
+.tech-section,
+.idea-section {
+  padding: 56px 40px;
 }
 
+.about-section h2,
+.services-section h2,
 .projects-section h2,
 .tech-section h2 {
   color: white;
-  font-size: 40px;
-  margin-bottom: 30px;
+
+  font-size: 36px;
+
+  margin: 0 0 24px;
 }
 
-.projects-section {
-  padding: 40px;
-}
+.seccion-etiqueta {
+  display: block;
 
-.projects-section h2 {
-  color: white;
-  margin-bottom: 20px;
+  color: #8b5cf6;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 12px;
 }
 
 .projects-container {
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
-}
-
-.tech-section {
-  padding: 40px;
-}
-
-.tech-section h2 {
-  color: white;
-  margin-bottom: 20px;
 }
 
 .tech-container {
@@ -87,15 +77,7 @@ body {
 }
 
 .about-section {
-  padding: 40px;
-
   color: white;
-}
-
-.about-section h2 {
-  font-size: 40px;
-
-  margin-bottom: 24px;
 }
 
 .about-section p {
@@ -193,13 +175,11 @@ body {
 }
 
 .services-section {
-  padding: 40px;
-
   color: white;
 }
 
 .services-section h2 {
-  font-size: 40px;
+  font-size: 30px;
 
   margin-bottom: 16px;
 }
@@ -359,10 +339,6 @@ body {
   max-width: 100%;
 }
 
-.idea-section {
-  padding: 40px;
-}
-
 .idea-card {
   background-color: #1e1e1e;
 
@@ -395,4 +371,46 @@ body {
   max-width: 600px;
 
   margin: 0 auto 28px;
+}
+
+/* Ajustes para celulares: al final para que tengan prioridad */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .about-section,
+  .services-section,
+  .projects-section,
+  .tech-section,
+  .idea-section {
+    padding: 40px 24px;
+  }
+
+  .about-section h2,
+  .services-section h2,
+  .projects-section h2,
+  .tech-section h2 {
+    font-size: 30px;
+  }
+
+  .services-section h2 {
+    font-size: 26px;
+  }
+
+  .hero-description {
+    font-size: 18px;
+  }
+
+  .projects-container {
+    justify-content: center;
+  }
+
 }

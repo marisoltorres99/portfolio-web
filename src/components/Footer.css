@@ -11,11 +11,13 @@
 }
 
 .footer h2 {
-  margin-bottom: 20px;
+  font-size: 28px;
+  margin: 0 0 20px;
 }
 
 .footer p {
   color: #cfcfcf;
+  margin: 0 0 8px;
 }
 .footer-email {
   color: #8b5cf6;
