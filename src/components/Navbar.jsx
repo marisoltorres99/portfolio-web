@@ -15,11 +15,7 @@ function Navbar() {
         </li>
 
         <li>
-          <a href="#proyectos">Proyectos</a>
-        </li>
-
-        <li>
-          <a href="#tecnologias">Tecnologías</a>
+          <a href="#demos">Demos</a>
         </li>
 
         <li>

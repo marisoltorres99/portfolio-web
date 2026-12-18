@@ -21,15 +21,13 @@ body {
 .about-section,
 .services-section,
 .projects-section,
-.tech-section,
 .idea-section {
   padding: 56px 40px;
 }
 
 .about-section h2,
 .services-section h2,
-.projects-section h2,
-.tech-section h2 {
+.projects-section h2 {
   color: white;
 
   font-size: 36px;
@@ -57,23 +55,6 @@ body {
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
-}
-
-.tech-container {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.tech-container span {
-  background-color: #1e1e1e;
-  color: white;
-
-  padding: 10px 20px;
-
-  border-radius: 999px;
-
-  border: 1px solid #2c2c2c;
 }
 
 .about-section {
@@ -389,15 +370,13 @@ body {
   .about-section,
   .services-section,
   .projects-section,
-  .tech-section,
   .idea-section {
     padding: 40px 24px;
   }
 
   .about-section h2,
   .services-section h2,
-  .projects-section h2,
-  .tech-section h2 {
+  .projects-section h2 {
     font-size: 30px;
   }
 

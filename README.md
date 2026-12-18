@@ -1,6 +1,6 @@
 # Portfolio Web
 
-Portfolio personal desarrollado con React para mostrar proyectos, tecnologías y perfil profesional.
+Página personal desarrollada con React para promocionar mis servicios de desarrollo para negocios, con demos de cada uno.
 
 ## Tecnologías utilizadas
 
@@ -15,8 +15,7 @@ Portfolio personal desarrollado con React para mostrar proyectos, tecnologías y
 * **Inicio:** presentación con links a GitHub y LinkedIn.
 * **Sobre mí:** línea de tiempo con los comienzos, la formación (Analista Universitaria de Sistemas, UTN) y la actualidad.
 * **Servicios:** soluciones para negocios (gestión de turnos, control de stock, organización del negocio y control de ingresos), cada una vinculada a su demo.
-* **Proyectos:** demos agrupadas por servicio. Mientras una demo no está publicada, su grupo muestra "Demo en desarrollo".
-* **Tecnologías:** herramientas con las que trabajo.
+* **Demos:** agrupadas por servicio. Mientras una demo no está publicada, su grupo muestra "Demo en desarrollo".
 * **¿Tenés otra idea en mente?:** invitación a proponer sistemas a medida.
 * **Contacto:** email (link `mailto:`), usuario de WhatsApp y ubicación.
 

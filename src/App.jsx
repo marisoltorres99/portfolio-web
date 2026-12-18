@@ -151,8 +151,8 @@ function App() {
 
           </section>
 
-          <section id="proyectos" className="projects-section">
-            <h2>Proyectos</h2>
+          <section id="demos" className="projects-section">
+            <h2>Demos</h2>
 
             <p className="projects-intro">
               Demos de cada servicio, para que veas cómo podría funcionar en tu negocio.
@@ -192,23 +192,6 @@ function App() {
                 )
               })
             }
-          </section>
-
-          <section id="tecnologias" className="tech-section">
-
-            <h2>Tecnologías</h2>
-
-            <div className="tech-container">
-
-              <span>Python</span>
-              <span>Flask</span>
-              <span>React</span>
-              <span>JavaScript</span>
-              <span>SQL</span>
-              <span>.NET</span>
-
-            </div>
-
           </section>
 
           <section className="idea-section">
