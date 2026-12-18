@@ -1,5 +1,4 @@
 import "./Hero.css"
-import { Code, Mail } from "lucide-react"
 
 function Hero({ nombre, descripcion }) {
   return (
@@ -15,20 +14,12 @@ function Hero({ nombre, descripcion }) {
 
       <div className="hero-buttons">
 
-        <a
-          href="https://github.com/marisoltorres99"
-          target="_blank"
-        >
-          <Code size={20} />
-          GitHub
+        <a href="#servicios">
+          Ver servicios
         </a>
 
-        <a
-          href="https://www.linkedin.com/in/marisol-torres-088092217"
-          target="_blank"
-        >
-          <Mail size={20} />
-          LinkedIn
+        <a href="#contacto" className="hero-boton-secundario">
+          Contactame
         </a>
 
       </div>

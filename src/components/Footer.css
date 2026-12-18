@@ -32,3 +32,31 @@
 
   text-decoration: underline;
 }
+
+.footer-redes {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 24px;
+
+  margin-top: 20px;
+}
+
+.footer-redes a {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #cfcfcf;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.footer-redes a:hover {
+  color: #8b5cf6;
+}

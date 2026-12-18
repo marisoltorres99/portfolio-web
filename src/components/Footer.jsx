@@ -1,4 +1,5 @@
 import "./Footer.css"
+import { Briefcase, Code } from "lucide-react"
 
 function Footer() {
   return (
@@ -24,6 +25,28 @@ function Footer() {
       <p>
         Rosario, Argentina
       </p>
+
+      <div className="footer-redes">
+
+        <a
+          href="https://github.com/marisoltorres99"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Code size={20} />
+          GitHub
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/marisol-torres-088092217"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Briefcase size={20} />
+          LinkedIn
+        </a>
+
+      </div>
 
     </footer>
   )

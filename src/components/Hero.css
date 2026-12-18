@@ -50,6 +50,10 @@
 .hero-buttons {
   display: flex;
 
+  flex-wrap: wrap;
+
+  justify-content: center;
+
   gap: 16px;
 
   margin-top: 20px;
@@ -74,4 +78,18 @@
 .hero-buttons a:hover {
   background-color: #7c3aed;
   transform: translateY(-2px);
+}
+
+.hero-buttons .hero-boton-secundario {
+  background-color: transparent;
+
+  border: 1px solid #8b5cf6;
+
+  color: #8b5cf6;
+}
+
+.hero-buttons .hero-boton-secundario:hover {
+  background-color: #8b5cf6;
+
+  color: white;
 }

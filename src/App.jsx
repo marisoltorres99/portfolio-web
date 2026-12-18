@@ -67,7 +67,7 @@ function App() {
         <main className="main-container">
           <Hero
             nombre="Marisol Torres"
-            descripcion="Analista Universitaria de Sistemas y desarrolladora Full Stack."
+            descripcion="Desarrollo sistemas a medida para que tu negocio funcione más ordenado."
           />
 
           <section className="about-section">

@@ -12,12 +12,12 @@ Página personal desarrollada con React para promocionar mis servicios de desarr
 
 ## Secciones
 
-* **Inicio:** presentación con links a GitHub y LinkedIn.
+* **Inicio:** presentación con botones para ver los servicios y contactarme.
 * **Sobre mí:** línea de tiempo con los comienzos, la formación (Analista Universitaria de Sistemas, UTN) y la actualidad.
 * **Servicios:** soluciones para negocios (gestión de turnos, control de stock, organización del negocio y control de ingresos), cada una vinculada a su demo.
 * **Demos:** agrupadas por servicio. Mientras una demo no está publicada, su grupo muestra "Demo en desarrollo".
 * **¿Tenés otra idea en mente?:** invitación a proponer sistemas a medida.
-* **Contacto:** email (link `mailto:`), usuario de WhatsApp y ubicación.
+* **Contacto:** email (link `mailto:`), usuario de WhatsApp, ubicación y links a GitHub y LinkedIn.
 
 ## Características
 
