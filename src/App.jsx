@@ -4,6 +4,7 @@ import "./App.css"
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
 import gestionStockImg from "./assets/gestion-stock.png"
+import gestionTurnosImg from "./assets/gestion-turnos.png"
 import { CalendarClock, Package, ClipboardList, Wallet, Lightbulb } from "lucide-react"
 
 function App() {
@@ -21,6 +22,15 @@ function App() {
   //   github: "https://..."     // opcional
   // }
   const proyectos = [
+    {
+      id: 2,
+      servicio: 1,
+      titulo: "Sistema de Turnos",
+      descripcion: "Agenda para un centro de estética: clientes, servicios y turnos, con el resumen del día, los próximos turnos y aviso si un horario ya está ocupado.",
+      tecnologias: ["Python", "Flask", "SQL", "Bootstrap"],
+      imagen: gestionTurnosImg,
+      demo: "https://turnero-ymva.onrender.com"
+    },
     {
       id: 1,
       servicio: 2,
