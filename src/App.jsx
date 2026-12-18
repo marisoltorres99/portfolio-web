@@ -83,9 +83,10 @@ function App() {
                 <p>
                   Mi interés por la tecnología empezó desde chica. Siempre me gustó pasar tiempo en la
                   computadora: jugar videojuegos, escuchar música y charlar con mis amigos después del
-                  colegio. Con el tiempo me empezó a dar curiosidad cómo funcionaba todo eso, y descubrí
-                  que la tecnología también podía simplificar tareas, resolver problemas y hacerle más
-                  fácil el día a día a la gente. Por eso decidí estudiar sistemas en la universidad.
+                  colegio. Con el tiempo, además de usarla, quise entender cómo funcionaba por dentro, y
+                  descubrí que la tecnología también podía simplificar tareas, resolver problemas y
+                  hacerle más fácil el día a día a la gente. Por eso decidí estudiar sistemas en la
+                  universidad.
                 </p>
               </li>
 
